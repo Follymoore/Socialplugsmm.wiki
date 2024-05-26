@@ -1,0 +1,216 @@
+Welcome to the Socialplugsmm wiki!
+![download](https://github.com/Follymoore/Socialplugsmm/assets/131936444/85cfb03b-7795-4339-adcd-1b07a0b0b284)
+Symfony
+ \ 
+Component
+ \ 
+HttpKernel
+ \ 
+Exception
+ \ 
+MethodNotAllowedHttpException
+PHP 8.1.26
+10.22.0
+The GET method is not supported for route login_now. Supported methods: POST.
+
+Expand vendor frames
+27 vendor frames
+index
+.php
+ 
+: 56
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+|
+
+| Composer provides a convenient, automatically generated class loader for
+
+| this application. We just need to utilize it! We'll simply require it
+
+| into the script here so we don't need to manually load our classes.
+
+|
+
+*/
+
+
+
+require __DIR__.'/vendor/autoload.php';
+
+
+
+/*
+
+|--------------------------------------------------------------------------
+
+| Run The Application
+
+|--------------------------------------------------------------------------
+
+|
+
+| Once we have the application, we can handle the incoming request using
+
+| the application's HTTP kernel. Then, we will send the response back
+
+| to this client's browser, allowing them to enjoy our application.
+
+|
+
+*/
+
+
+
+$app = require_once __DIR__.'/bootstrap/app.php';
+
+
+
+$kernel = $app->make(Kernel::class);
+
+
+
+$response = $kernel->handle(
+
+    $request = Request::capture()
+
+)->send();
+
+
+
+$kernel->terminate($request, $response);
+
+REQUEST
+https://verifyasap.com/login_now
+GET
+curl "https://verifyasap.com/login_now" \
+   -X GET \
+   -H 'accept: text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.9' \
+   -H 'accept-encoding: gzip, deflate, br' \
+   -H 'accept-language: en-US,en;q=0.9' \
+   -H 'cookie: XSRF-TOKEN=eyJpdiI6ImxHM1NFYTZsTWdwWFRZSFBmenpZeEE9PSIsInZhbHVlIjoiY29XdmlqbFZMRFhwRDRJWmhlME9JN2lqSXMzSmFMbG1FT3paOWNFNDFNeGNRTlB5OGMwK0VHL1FJOTQzMkxSUjY1dVd5V0NZVmFCL0NKd0ovSmpEYi84TEFqMCtKc00xVkNpaVlWb204MVJuTU1IREsxdXV3cFJoTE9aUHFKaEEiLCJtYWMiOiJlZjc0Mzc2MDdjMjgxNDdkNDkyNTRhOTQ3ZDU1ZjM5YzFiYmY4YTA1ZDE4MjllNjJmYTNkZjQ4MGY0NGE2Njc0IiwidGFnIjoiIn0%3D; laravel_session=eyJpdiI6IlB0U09VR2pxcmIyTXhCZllhME15SHc9PSIsInZhbHVlIjoiVXFRaVdma2tncy9hQVNwWnNNUHBDcDlUYklIRWhQQThIekZrNFJocXhxZWoxTDNkT2FjRW9MUFhQdms1WDZXdWpUTThkZHBVRHFod0FnbDNrbmluRUVoVzhWQmkrQ2I1VGp2cnBsUHZ5VThtYnpDY0RJMWExanhEZTVGUmR1bnUiLCJtYWMiOiI4NjRlZWFmMmE1OGE1YWM2NmZkMDk2ZTIwNzE1MjE3MjFhZGI4NDM1ZTU5N2U1N2QxYjcxMTVmNWIwOGU1YmU1IiwidGFnIjoiIn0%3D' \
+   -H 'host: verifyasap.com' \
+   -H 'user-agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/95.0.4638.74 Safari/537.36' \
+   -H 'cache-control: max-age=0' \
+   -H 'sec-ch-ua: "Google Chrome";v="95", "Chromium";v="95", ";Not A Brand";v="99"' \
+   -H 'sec-ch-ua-mobile: ?0' \
+   -H 'sec-ch-ua-platform: "Linux"' \
+   -H 'dnt: 1' \
+   -H 'upgrade-insecure-requests: 1' \
+   -H 'sec-fetch-site: same-origin' \
+   -H 'sec-fetch-mode: navigate' \
+   -H 'sec-fetch-user: ?1' \
+   -H 'sec-fetch-dest: document' \
+   -H 'x-https: 1';
+
+
+Browser
+Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/95.0.4638.74 Safari/537.36
+
+Headers
+accept
+text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.9
+
+accept-encoding
+gzip, deflate, br
+
+accept-language
+en-US,en;q=0.9
+
+cookie
+XSRF-TOKEN=eyJpdiI6ImxHM1NFYTZsTWdwWFRZSFBmenpZeEE9PSIsInZhbHVlIjoiY29XdmlqbFZMRFhwRDRJWmhlME9JN2lqSXMzSmFMbG1FT3paOWNFNDFNeGNRTlB5OGMwK0VHL1FJOTQzMkxSUjY1dVd5V0NZVmFCL0NKd0ovSmpEYi84TEFqMCtKc00xVkNpaVlWb204MVJuTU1IREsxdXV3cFJoTE9aUHFKaEEiLCJtYWMiOiJlZjc0Mzc2MDdjMjgxNDdkNDkyNTRhOTQ3ZDU1ZjM5YzFiYmY4YTA1ZDE4MjllNjJmYTNkZjQ4MGY0NGE2Njc0IiwidGFnIjoiIn0%3D; laravel_session=eyJpdiI6IlB0U09VR2pxcmIyTXhCZllhME15SHc9PSIsInZhbHVlIjoiVXFRaVdma2tncy9hQVNwWnNNUHBDcDlUYklIRWhQQThIekZrNFJocXhxZWoxTDNkT2FjRW9MUFhQdms1WDZXdWpUTThkZHBVRHFod0FnbDNrbmluRUVoVzhWQmkrQ2I1VGp2cnBsUHZ5VThtYnpDY0RJMWExanhEZTVGUmR1bnUiLCJtYWMiOiI4NjRlZWFmMmE1OGE1YWM2NmZkMDk2ZTIwNzE1MjE3MjFhZGI4NDM1ZTU5N2U1N2QxYjcxMTVmNWIwOGU1YmU1IiwidGFnIjoiIn0%3D
+
+host
+verifyasap.com
+
+user-agent
+Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/95.0.4638.74 Safari/537.36
+
+cache-control
+max-age=0
+
+sec-ch-ua
+"Google Chrome";v="95", "Chromium";v="95", ";Not A Brand";v="99"
+
+sec-ch-ua-mobile
+?0
+
+sec-ch-ua-platform
+"Linux"
+
+dnt
+1
+
+upgrade-insecure-requests
+1
+
+sec-fetch-site
+same-origin
+
+sec-fetch-mode
+navigate
+
+sec-fetch-user
+?1
+
+sec-fetch-dest
+document
+
+x-https
+1
+
+Body
+[]
+
+CONTEXT
+Git
+Out of stock number updated
+35a4621f0632844ac20a0ee9bed75fe126d994c2
+
+View commit 35a4621
+Last commit is dirty. (Un)staged changes have been made since this commit.
+
+Versions
+Php Version
+8.1.26
+
+Laravel Version
+10.22.0
+
+Laravel Locale
+en
+
+Laravel Config Cached
+false
+App Debug
+true
+App Env
+production
